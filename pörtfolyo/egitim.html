@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eğitim ve Sertifikalar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f5f6ef;
+            font-family: Arial, sans-serif;
+            color: #222820;
+        }
+
+        /* ÜST MENÜ */
+
+        .ustMenu {
+            width: 100%;
+            height: 80px;
+            border-bottom: 2px solid #009fe3;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 5.5%;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #222;
+            font-size: 13px;
+            margin-left: 25px;
+        }
+
+        .aktif {
+            background-color: #d7f58b;
+            padding: 10px 15px;
+            border-radius: 25px;
+        }
+
+        .iletisim {
+            border: 1px solid #333;
+            padding: 12px 25px;
+            border-radius: 25px;
+        }
+
+        /* BAŞLIK ALANI */
+
+        .baslikAlani {
+            padding: 40px 5.5% 50px;
+            border-bottom: 2px solid #009fe3;
+        }
+
+        .ustYazi {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .baslikAlani h1 {
+            font-size: 52px;
+            font-weight: normal;
+            margin: 0;
+            line-height: 1.15;
+            max-width: 650px;
+        }
+
+        .aciklama {
+            color: #777;
+            font-size: 14px;
+            margin-top: 18px;
+        }
+
+        /* İÇERİK ALANI */
+
+        .icerik {
+            display: flex;
+            gap: 35px;
+            padding: 12px 5.5% 50px;
+        }
+
+        .solAlan {
+            width: 38%;
+        }
+
+        .sagAlan {
+            width: 62%;
+        }
+
+        .alanBaslik {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+        /* OKUL KUTUSU */
+
+        .okulKutu {
+            background-color: #222a24;
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            min-height: 310px;
+        }
+
+        .devamEdiyor {
+            display: inline-block;
+            background-color: #d7f58b;
+            color: #222;
+            padding: 7px 13px;
+            font-size: 10px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+
+        .okulKutu h2 {
+            font-size: 21px;
+            font-weight: normal;
+            line-height: 1.3;
+            margin-top: 10px;
+        }
+
+        .bolumBaslik {
+            font-size: 10px;
+            color: #bfc8bb;
+            margin-top: 20px;
+        }
+
+        .bolum {
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        .odakAlani {
+            background-color: #344333;
+            padding: 15px;
+            border-radius: 9px;
+            margin-top: 20px;
+        }
+
+        .odakAlani span {
+            color: #d7f58b;
+            font-size: 10px;
+        }
+
+        .odakAlani p {
+            font-size: 13px;
+            margin-bottom: 0;
+            color: #ddd;
+        }
+
+        /* SERTİFİKALAR */
+
+        .sertifika {
+            border-top: 1px solid #dedfd7;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sertifika h2 {
+            font-size: 18px;
+            font-weight: normal;
+            margin: 0;
+        }
+
+        .sertifika p {
+            font-size: 12px;
+            color: #777;
+            margin-bottom: 0;
+        }
+
+        .sertifikaSag {
+            text-align: right;
+        }
+
+        .tamamlandi {
+            display: inline-block;
+            background-color: #eeefe6;
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 9px;
+            margin-bottom: 8px;
+        }
+
+        .belge {
+            display: block;
+            text-decoration: none;
+            color: #222;
+            font-size: 11px;
+        }
+
+        /* ALT ALAN */
+
+        .altAlan {
+            background-color: #edf0e5;
+            padding: 25px 5.5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .altAlan h2 {
+            font-size: 18px;
+        }
+
+        .altAlan p {
+            font-size: 11px;
+            color: #777;
+        }
+
+        /* TELEFON UYUMLULUĞU */
+
+        @media screen and (max-width: 700px) {
+
+            .ustMenu {
+                height: auto;
+                padding: 20px;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .menu a {
+                margin: 5px;
+                font-size: 11px;
+            }
+
+            .baslikAlani {
+                padding: 30px 20px;
+            }
+
+            .baslikAlani h1 {
+                font-size: 38px;
+            }
+
+            .icerik {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .solAlan, .sagAlan {
+                width: 100%;
+            }
+
+            .altAlan {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .sertifika h2 {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ÜST MENÜ -->
+
+    <div class="ustMenu">
+
+        <div class="logo">
+            Bersi Akdağ.
+        </div>
+
+        <div class="menu">
+            <a href="index.html">Ana sayfa</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="#" class="aktif">Eğitim & sertifikalar</a>
+            <a href="#" class="iletisim">İletişime geç ↗</a>
+        </div>
+
+    </div>
+
+
+    <!-- BAŞLIK ALANI -->
+
+    <div class="baslikAlani">
+
+        <p class="ustYazi">EĞİTİM & SERTİFİKALAR</p>
+
+        <h1>
+            Öğrenmek, hiç bitmeyen
+            bir yolculuk.
+        </h1>
+
+        <p class="aciklama">
+            Eğitim hayatım ve kendime kattığım yeni yetkinlikler, kısacası burada.
+        </p>
+
+    </div>
+
+
+    <!-- İÇERİK ALANI -->
+
+    <div class="icerik">
+
+        <!-- SOL TARAF -->
+
+        <div class="solAlan">
+
+            <p class="alanBaslik">
+                01 / DEVAM EDEN EĞİTİM
+            </p>
+
+            <div class="okulKutu">
+
+                <span class="devamEdiyor">
+                    DEVAM EDİYOR
+                </span>
+
+                <h2>
+                    KIRAÇ BORSA İSTANBUL
+                    MESLEKİ VE TEKNİK ANADOLU
+                    LİSESİ
+                </h2>
+
+                <p class="bolumBaslik">
+                    BÖLÜM
+                </p>
+
+                <h3 class="bolum">
+                    Bilişim
+                </h3>
+
+                <div class="odakAlani">
+
+                    <span>ODAK ALANIM</span>
+
+                    <p>
+                        Bilişim Teknolojileri.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SAĞ TARAF -->
+
+        <div class="sagAlan">
+
+            <p class="alanBaslik">
+                02 / TAMAMLANAN SERTİFİKALAR
+            </p>
+
+
+            <div class="sertifika">
+
+                <div>
+                    <h2>İşinizi İnternete Taşıyın</h2>
+                    <p>Bilgeiş · 2025</p>
+                </div>
+
+                <div class="sertifikaSag">
+                    <span class="tamamlandi">
+                        TAMAMLANDI
+                    </span>
+
+                    <a href="#" class="belge">
+                        Belgeyi gör ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="sertifika">
+
+                <div>
+                    <h2>Arduino ile Mikrodenetleyicilere Giriş</h2>
+                    <p>Bilgeiş · 2025</p>
+                </div>
+
+                <div class="sertifikaSag">
+                    <span class="tamamlandi">
+                        TAMAMLANDI
+                    </span>
+
+                    <a href="#" class="belge">
+                        Belgeyi gör ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="sertifika">
+
+                <div>
+                    <h2>Python Programlama</h2>
+                    <p>Bilgeiş · 2025</p>
+                </div>
+
+                <div class="sertifikaSag">
+                    <span class="tamamlandi">
+                        TAMAMLANDI
+                    </span>
+
+                    <a href="#" class="belge">
+                        Belgeyi gör ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ALT ALAN -->
+
+    <div class="altAlan">
+
+        <h2>Bersi Akdağ.</h2>
+
+        <p>© 2026 Bersi Akdağ</p>
+
+        <p>akdagbersi@gmail.com</p>
+
+    </div>
+
+</body>
+</html>
