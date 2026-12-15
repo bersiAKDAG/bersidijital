@@ -1,0 +1,452 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: "Inter", Arial, sans-serif;
+    background-color: #f6f7f1;
+    color: #1c221c;
+    line-height: 1.6;
+  }
+  
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  .kutu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  
+  h1 {
+    font-size: 84px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin: 30px 0;
+  }
+  
+  h2 {
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-top: 18px;
+  }
+  
+  small {
+    font-size: 11px;
+  }
+  
+  .ust {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+  
+  .logo {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  nav a {
+    padding: 8px 16px;
+    border-radius: 30px;
+  }
+  
+  nav .aktif {
+    background-color: #d3f681;
+  }
+  
+  nav .cerceveli {
+    border: 1px solid #1c221c;
+    padding: 11px 28px;
+  }
+  
+  .giris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  
+  .etiket {
+    background-color: #d3f681;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  
+  .slogan {
+    font-size: 22px;
+    color: #5d645b;
+    margin-bottom: 20px;
+  }
+  
+  .aciklama {
+    font-size: 15px;
+    color: #5d645b;
+    margin-bottom: 28px;
+  }
+  
+  .butonlar {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .buton {
+    border: 1px solid #1c221c;
+    border-radius: 40px;
+    padding: 14px 40px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .koyu-buton {
+    background-color: #1c221c;
+    color: white;
+  }
+  
+  .dunya {
+    width: 400px;
+    background-color: #222a22;
+    color: white;
+    border-radius: 22px;
+    padding: 28px;
+  }
+  
+  .dunya-ust {
+    display: flex;
+    justify-content: space-between;
+    color: #a9b0a6;
+  }
+  
+  .ok {
+    color: #d3f681;
+    font-size: 20px;
+  }
+  
+  .yarat {
+    color: #d3f681;
+    font-size: 52px;
+    margin: 24px 0;
+  }
+  
+  .satir {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 7px 0;
+  }
+  
+  .satir span {
+    color: #a9b0a6;
+  }
+  
+  .not {
+    display: inline-block;
+    background-color: #35412f;
+    color: #d3f681;
+    font-size: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-top: 24px;
+  }
+  
+  .alt-yazi {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #6d736b;
+    padding-bottom: 60px;
+  }
+  
+  .hakkimda {
+    border-top: 1px solid #dde0d6;
+    padding-top: 110px;
+    padding-bottom: 100px;
+  }
+  
+  .iki-sutun {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .sol {
+    width: 38%;
+  }
+  
+  .sag {
+    width: 62%;
+  }
+  
+  .sag h3 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+  }
+  
+  .hakkimda .sag p {
+    color: #5d645b;
+    font-size: 15px;
+  }
+  
+  .bilgiler {
+    display: flex;
+    gap: 18px;
+    margin-top: 50px;
+  }
+  
+  .bilgi {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #ebede5;
+    border-radius: 12px;
+    padding: 22px;
+  }
+  
+  .bilgi small {
+    color: #6d736b;
+  }
+  
+  .teknolojiler {
+    background-color: #222a22;
+    color: white;
+    padding: 60px 0;
+  }
+  
+  .tek-baslik {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+  }
+  
+  .tek-baslik p {
+    font-size: 14px;
+    color: #a9b0a6;
+  }
+  
+  .kartlar {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 14px;
+  }
+  
+  .kart {
+    position: relative;
+    background-color: #2f392e;
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 150px;
+  }
+  
+  .kart small {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: #a9b0a6;
+  }
+  
+  .kart h3 {
+    color: #d3f681;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  
+  .kart p {
+    font-size: 13px;
+    color: #c3c9c0;
+  }
+  
+  .genis {
+    grid-column: span 2;
+  }
+  
+  .sss {
+    background-color: #ebede5;
+    padding: 70px 0;
+  }
+  
+  .sss .sol p {
+    font-size: 14px;
+    color: #6d736b;
+    margin-top: 24px;
+  }
+  
+  details {
+    border-top: 1px solid #d8dbd1;
+    padding: 22px 0;
+  }
+  
+  details:last-child {
+    border-bottom: 1px solid #d8dbd1;
+  }
+  
+  summary {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  
+  summary::after {
+    content: "+";
+    font-size: 20px;
+  }
+  
+  details[open] summary::after {
+    content: "−";
+  }
+  
+  details p {
+    font-size: 14px;
+    color: #6d736b;
+    margin-top: 12px;
+  }
+  
+  .iletisim {
+    background-color: #d3f681;
+    padding: 60px 0;
+  }
+  
+  .iletisim h2 {
+    font-size: 56px;
+  }
+  
+  .iletisim-ust {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 36px;
+  }
+  
+  .yuvarlak {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #1c221c;
+    color: #d3f681;
+    font-size: 36px;
+  }
+  
+  .iletisim-alt {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  
+  .iletisim-alt p {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  .eposta {
+    font-size: 24px;
+    font-weight: 500;
+  }
+  
+  .baglantilar {
+    display: flex;
+    gap: 26px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  footer {
+    background-color: #ebede5;
+    padding: 26px 0;
+  }
+  
+  footer .kutu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+  }
+  
+  footer small {
+    color: #6d736b;
+  }
+  
+  @media (max-width: 850px) {
+    .kutu {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  
+    h1 {
+      font-size: 56px;
+    }
+  
+    h2,
+    .iletisim h2 {
+      font-size: 32px;
+    }
+  
+    .ust,
+    .giris,
+    .iki-sutun,
+    .bilgiler,
+    .tek-baslik,
+    .iletisim-alt,
+    footer .kutu {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 20px;
+    }
+  
+    nav,
+    .butonlar {
+      flex-wrap: wrap;
+    }
+  
+    .sol,
+    .sag,
+    .dunya {
+      width: 100%;
+    }
+  
+    .kartlar {
+      grid-template-columns: 1fr;
+    }
+  
+    .genis {
+      grid-column: span 1;
+    }
+  
+    .yuvarlak {
+      width: 64px;
+      height: 64px;
+    }
+  }
