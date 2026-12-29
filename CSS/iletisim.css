@@ -1,0 +1,9 @@
+.ilet { padding-top: 60px; padding-bottom: 90px; }
+.ilet h1 { font-size: clamp(40px, 7vw, 72px); margin: 0 0 18px; }
+.ilet > p { max-width: 520px; margin-bottom: 40px; }
+.ilet-kartlar { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.ilet-kartlar .bilgi { padding: 30px; min-width: 0; }
+.ilet-kartlar b { font-size: clamp(17px, 2.6vw, 28px); font-weight: 600; overflow-wrap: anywhere; }
+.ilet-kartlar span { font-size: 13px; color: #6d8f2c; }
+.koyu .ilet-kartlar span { color: #c2ee80; }
+@media (max-width: 700px) { .ilet-kartlar { grid-template-columns: 1fr; } }

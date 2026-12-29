@@ -1,0 +1,51 @@
+/* Bütün sayfaların ortak menüsü ve koyu teması */
+.kh-ust.sabit { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 5.5%; background: #101316; color: #fff; }
+.sabit .kh-logo { font: 700 22px Inter, Arial, sans-serif; color: #fff; text-decoration: none; }
+.sabit i { font-style: normal; color: #c2ee80; }
+.sabit .kh-menu { display: flex; flex-wrap: wrap; gap: 4px; border: 1px solid #ffffff30; border-radius: 40px; font: 500 13px Inter, Arial, sans-serif; }
+.sabit .kh-menu a { color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 40px; border-bottom: 2px solid transparent; }
+.sabit .kh-menu .secili { background: #ffffff0a; border-bottom-color: #c2ee80; }
+.sabit .kh-ay { width: 44px; height: 44px; border-radius: 50%; border: 1px solid #ffffff40; background: none; color: #fff; font-size: 20px; cursor: pointer; }
+@media (max-width: 850px) {
+  .sabit .kh-menu { order: 3; border: 0; font-size: 12px; }
+  .sabit .kh-menu a { padding: 7px 10px; }
+}
+
+body.koyu { background: #101316; color: #eef0ee; }
+.koyu .hakkimda, .koyu details, .koyu .proje, .koyu .ikili, .koyu .durum, .koyu .sertifika, .koyu .baslikAlani { border-color: #ffffff1c !important; }
+.koyu .bilgi, .koyu .sss, .koyu footer, .koyu .altAlan, .koyu .onizleme { background: #171b1d; }
+.koyu .teknolojiler { background: #151a18; }
+.koyu .slogan, .koyu .aciklama, .koyu .hakkimda .sag p, .koyu .bilgi small, .koyu details p, .koyu .sss .sol p,
+.koyu .p-giris small, .koyu .p-baslik p, .koyu .p-ust, .koyu .p-bilgi p, .koyu .dipnot,
+.koyu .ustYazi, .koyu .alanBaslik, .koyu .sertifika p, .koyu .altAlan p, .koyu footer small { color: #aeb4b0; }
+.koyu .etiket { color: #15200f; background: #c2ee80; }
+.koyu .giris .buton:not(.koyu-buton) { border-color: #eef0ee; }
+.koyu .giris .koyu-buton { background: #c2ee80; border-color: #c2ee80; color: #15200f; }
+.koyu .ekran { background: #262d29; color: #eef0ee; }
+.koyu .girdi, .koyu .etiketler span, .koyu .proje li { background: #2a302d; color: #cfd4d0; }
+.koyu .mini { color: #15200f; }
+.koyu .tamamlandi { background: #2a302d; color: #c2ee80; }
+.koyu .belge { color: #c2ee80; }
+.koyu .okulKutu { background: #1b211e; }
+.koyu .iletisim, .koyu .cagri { color: #15200f; background: #c2ee80; }
+
+/* Kart ve buton animasyonları */
+.kart, .bilgi, .dunya, .onizleme, .okulKutu { position: relative; overflow: hidden; transition: transform .35s cubic-bezier(.3,1.6,.5,1), box-shadow .35s; }
+.kart::after, .bilgi::after, .dunya::after, .onizleme::after, .okulKutu::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background: #c2ee80; transform: scaleX(0); transform-origin: left; transition: transform .4s; }
+.sertifika { transition: padding .3s, background-color .3s; }
+.buton, .kis-hero form button, .yuvarlak, .yb-tamam, .kh-ay, .kh-menu a, .baglantilar a, .belge { transition: transform .25s cubic-bezier(.3,1.8,.5,1), box-shadow .25s, background-color .25s, filter .25s; }
+
+@media (hover: hover) {
+  .kart:hover, .bilgi:hover, .dunya:hover, .onizleme:hover, .okulKutu:hover { transform: translateY(-10px); box-shadow: 0 18px 30px rgba(0,0,0,.28); }
+  .kart:hover::after, .bilgi:hover::after, .dunya:hover::after, .onizleme:hover::after, .okulKutu:hover::after { transform: scaleX(1); }
+  .sertifika:hover { padding-left: 14px; padding-right: 14px; background: rgba(194,238,128,.08); }
+  .buton:hover, .kis-hero form button:hover, .yb-tamam:hover { transform: translateY(-4px) scale(1.04); box-shadow: 0 10px 24px rgba(194,238,128,.35); filter: brightness(1.08); }
+  .yuvarlak:hover, .kh-ay:hover { transform: rotate(20deg) scale(1.12); }
+  .kh-menu a:hover, .baglantilar a:hover, .belge:hover { transform: translateY(-3px); }
+  .kh-menu a:hover { background: #ffffff14; }
+}
+.buton:active, .kis-hero form button:active, .yb-tamam:active { transform: scale(.96); }
+@media (prefers-reduced-motion: reduce) {
+  .kart, .bilgi, .dunya, .onizleme, .okulKutu, .buton, .kis-hero form button, .yuvarlak, .kh-ay, .kh-menu a { transition: none; }
+}
+.butonlar { flex-wrap: wrap; }

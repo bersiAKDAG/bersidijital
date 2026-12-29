@@ -1,0 +1,62 @@
+.kis-hero { position: relative; container-type: inline-size; aspect-ratio: 1672 / 941; background: #101316; color: #fff; overflow: hidden; }
+.kis-hero i { font-style: normal; color: #c2ee80; }
+.kh-manzara { position: absolute; inset: 0; }
+.kh-kadraj { position: relative; container-type: inline-size; }
+.kh-kadraj img { display: block; width: 100%; }
+.kh-tabela { position: absolute; left: 70.9%; top: 47.8%; width: 12.7%; height: 8.6%; display: flex; align-items: center; justify-content: center; text-align: center; font: 600 1.95cqw/1 Caveat, cursive; overflow: hidden; }
+.kh-tabela.uzun { font-size: 1.35cqw; }
+
+.kh-ust, .kh-yazi, .kh-kaydir, .kh-serit { position: absolute; }
+.kh-ust { inset: 1.5cqw 5.2cqw auto; display: flex; align-items: center; justify-content: space-between; }
+.kh-logo { font-size: 1.7cqw; font-weight: 700; }
+.kh-menu { position: absolute; left: 26.4cqw; gap: .6cqw; padding: 0 .9cqw 0 0; border: 1px solid #ffffff30; border-radius: 3cqw; font-size: .98cqw; white-space: nowrap; }
+.kh-menu a { padding: 1cqw 1.3cqw; border-radius: 3cqw; border-bottom: 2px solid transparent; }
+.kh-menu .secili { background: #ffffff0a; border-bottom-color: #c2ee80; }
+.kh-ay { width: 3.4cqw; height: 3.4cqw; border-radius: 50%; border: 1px solid #ffffff40; background: none; color: #fff; font-size: 1.6cqw; cursor: pointer; }
+
+.kh-yazi { left: 6.7cqw; top: 12.6cqw; }
+.kh-rozet { display: inline-block; border: 1px solid #ffffff35; border-radius: 3cqw; padding: .5cqw 1.2cqw; font-size: 1.05cqw; }
+.kis-hero h1 { font-size: 4.72cqw; font-weight: 700; line-height: 1.02; letter-spacing: -.05cqw; margin: 1cqw 0 0; white-space: nowrap; }
+.kis-hero h1 em { display: block; font-style: normal; color: #c2ee80; font-size: 5.55cqw; }
+.kh-alt { font-size: 1.4cqw; line-height: 1.25; color: #b9bdc0; margin-top: 1.6cqw; padding-top: 1.7cqw; background: linear-gradient(90deg, #ffffff60 50%, #ffffff25 50%) top left / 13.7cqw 1px no-repeat; }
+.kis-hero form { display: flex; gap: 1.1cqw; margin: 2cqw 0 1.4cqw; }
+.kis-hero input, .kis-hero form button { height: 4cqw; border-radius: 3cqw; font: 500 1.15cqw Inter, Arial, sans-serif; }
+.kis-hero input { width: 30.6cqw; padding: 0 1.8cqw; background: #ffffff08; border: 1px solid #ffffff50; color: #fff; }
+.kis-hero form button { width: 11.5cqw; border: 0; background: #c2ee80; color: #15200f; font-weight: 600; cursor: pointer; }
+.kh-not { font-size: 1.02cqw; color: #c5c9cc; }
+
+.kh-kaydir { left: 50%; transform: translateX(-50%); bottom: 4cqw; display: flex; flex-direction: column; align-items: center; gap: .9cqw; font-size: 1.02cqw; white-space: nowrap; }
+.kh-kaydir span { position: relative; width: 2cqw; height: 2.8cqw; border: 1px solid #ffffff90; border-radius: 2cqw; display: flex; align-items: center; justify-content: center; }
+.kh-kaydir span::before { content: ""; position: absolute; bottom: 100%; height: 3.8cqw; width: 1px; background: linear-gradient(transparent, #c2ee80); }
+.kh-serit { left: 4.4cqw; right: 4.4cqw; bottom: 1.9cqw; display: flex; align-items: center; font-size: .8cqw; color: #aeb3b6; white-space: nowrap; }
+.kh-serit b { color: #fff; font-size: 1cqw; padding-right: 1.7cqw; }
+.kh-serit span { border-left: 1px solid #ffffff30; padding: 0 1.7cqw; line-height: 2.4; }
+.kh-serit em { margin-left: auto; font-size: .98cqw; }
+.kh-serit em::before { content: ""; display: inline-block; width: 17.7cqw; height: 1px; background: #ffffff30; vertical-align: middle; margin-right: 1cqw; }
+.kh-ben { font-size: 84px; line-height: 1.05; letter-spacing: -3px; margin: 30px 0; }
+
+@media (max-width: 850px) {
+  .kis-hero { aspect-ratio: auto; container-type: normal; display: flex; flex-direction: column; }
+  .kh-ust, .kh-yazi, .kh-kaydir, .kh-serit { position: static; transform: none; }
+  .kh-ust { order: 0; flex-wrap: wrap; gap: 12px; padding: 16px 20px; }
+  .kh-logo { font-size: 20px; }
+  .kh-menu { position: static; order: 3; flex-wrap: wrap; font-size: 12px; white-space: normal; border: 0; padding: 0; }
+  .kh-menu a { padding: 6px 10px; }
+  .kh-ay { width: 40px; height: 40px; font-size: 20px; }
+  .kh-yazi { order: 1; padding: 20px; }
+  .kh-rozet, .kh-alt, .kh-not { font-size: 14px; }
+  .kh-rozet { padding: 6px 14px; }
+  .kis-hero h1 { font-size: 8.4vw; white-space: normal; margin-top: 14px; }
+  .kis-hero h1 em { font-size: 11vw; }
+  .kis-hero form { flex-direction: column; gap: 10px; margin: 20px 0; }
+  .kis-hero input, .kis-hero form button { width: 100%; height: 52px; font-size: 15px; padding: 0 20px; }
+  .kh-manzara { position: static; order: 2; overflow: hidden; }
+  .kh-kadraj { width: 250%; margin-left: -141%; }
+  .kh-kaydir { order: 3; align-self: center; font-size: 13px; padding: 16px; }
+  .kh-kaydir span { display: none; }
+  .kh-serit { display: none; }
+  .kh-ben { font-size: 56px; }
+}
+
+/* Kar yalnızca kürenin camı içinde */
+.kh-kar { position: absolute; left: 62.9%; top: 18.6%; width: 27.2%; border-radius: 50%; pointer-events: none; }
